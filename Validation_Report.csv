@@ -1,0 +1,5 @@
+0,1,2,3,4,5
+V01,Duplicate order IDs,25 extra duplicate rows identified; keep one row per order_id.,25 extra duplicate rows removed; 0 duplicate IDs remain.,PASS,Raw CSV: order_id duplicate check; deduplicated output row count.
+V02,Missing unit_price,Identify missing prices; do not estimate; exclude affected unique orders.,10 raw rows; 8 unique orders affected; 0 missing prices in analysis dataset.,PASS,Raw CSV unit_price null count and clean analysis dataset null count.
+V03,Invalid dates,Identify unparseable dates; do not guess; exclude affected unique orders.,12 raw rows; 10 unique orders affected; 0 invalid dates in analysis dataset.,PASS,Raw CSV date parsing with errors='coerce'; clean analysis date check.
+V04,Returned transactions,Returned=1 transactions must not contribute to net sales or gross profit under stated assumption.,39 returned transactions in analysis set; their net_sales and gross_profit are both 0.,PASS,Returned flag filter and calculated net_sales/gross_profit columns.

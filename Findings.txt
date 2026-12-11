@@ -1,0 +1,29 @@
+SWYNEX TASK 02 – FINDINGS
+========================
+Net sales: 699,180.00 (source units)
+Gross profit: 244,662.88 (source units)
+Overall gross margin: 34.99%
+
+Monthly:
+  month  valid_orders  net_units_sold  net_sales gross_profit gross_margin_pct
+2026-01            96             371 122,380.00    43,818.59           35.81%
+2026-02            94             397 138,590.00    51,457.25           37.13%
+2026-03            92             397 150,400.00    49,831.21           33.13%
+2026-04           100             403 140,890.00    47,995.62           34.07%
+2026-05           101             447 146,920.00    51,560.21           35.09%
+
+By category:
+   category  valid_orders  net_units_sold  net_sales gross_profit gross_margin_pct
+Accessories           113             465 155,730.00    53,451.66           34.32%
+Electronics           129             555 180,580.00    64,139.99           35.52%
+       Home           125             510 190,450.00    68,606.18           36.02%
+     Office           116             485 172,420.00    58,465.05           33.91%
+
+Key observations:
+- Highest net sales category: Home.
+- Highest gross margin category: Home.
+- Lowest gross margin category: Office.
+- Highest net sales month: 2026-03.
+- Highest gross profit month: 2026-05.
+
+Interpretation: category and month comparisons are descriptive. They do not establish why performance changed. The return treatment is an explicit assumption (returned=1 means full return).
